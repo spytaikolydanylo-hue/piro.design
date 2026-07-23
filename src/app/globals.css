@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  color: #252723;
+  background: #eee9dc;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #d1cebd;
+  background-image:
+    radial-gradient(ellipse at 10% 6%, rgba(250, 246, 229, 0.48), transparent 30%),
+    radial-gradient(ellipse at 88% 16%, rgba(157, 155, 131, 0.34), transparent 34%),
+    radial-gradient(ellipse at 22% 68%, rgba(246, 239, 216, 0.4), transparent 36%),
+    radial-gradient(ellipse at 76% 88%, rgba(164, 161, 136, 0.3), transparent 34%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><filter id='noise'><feTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/><feComponentTransfer><feFuncA type='linear' slope='0.34'/></feComponentTransfer></filter><rect width='120' height='120' filter='url(%23noise)' opacity='0.78'/></svg>");
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat;
+  background-size: cover, cover, cover, cover, 150px 150px;
+  background-position: 12% 8%, 84% 18%, 28% 72%, 78% 82%, 0 0;
+  color: #252723;
+}
+
+::selection {
+  background: rgba(83, 104, 79, 0.24);
+  color: #252723;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #53684f;
+  outline-offset: 4px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+img {
+  display: block;
+}
