@@ -13,9 +13,22 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Piro Design — Interior Design & Visualization",
+  title: "PIRO DESIGN — Interior Design & 3D Visualization",
   description:
-    "Piro Design is a modern interior design portfolio by Danylo Danylov, showcasing 3D visualization and digital experience for residential spaces.",
+    "PIRO DESIGN is a portfolio by Danylo Danylov specializing in interior design, 3D visualization, architectural visualization and digital experiences.",
+  keywords: [
+    "PIRO DESIGN",
+    "Danylo Danylov",
+    "interior design",
+    "3D visualization",
+    "architectural visualization",
+    "interior designer",
+  ],
+  authors: [{ name: "Danylo Danylov" }],
+  creator: "Danylo Danylov",
+  verification: {
+    google: "U4lzSOkOerprOdDJfybwVh64uDTBa5eDh1jEmULSvtI />",
+  },
 };
 
 export default function RootLayout({
@@ -26,7 +39,6 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full text-[#1c1914]">{children}</body>
