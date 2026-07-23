@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Danylo Danylov" }],
   creator: "Danylo Danylov",
   verification: {
-    google: "U4lzSOkOerprOdDJfybwVh64uDTBa5eDh1jEmULSvtI />",
+    google: "U4lzSOkOerprOdDJfybwVh64uDTBa5eDh1jEmULSvtI",
   },
 };
 
