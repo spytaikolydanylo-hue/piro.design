@@ -200,7 +200,7 @@ export default function Home() {
             <div className="border border-[#53684f]/25 bg-[#eee9dc]/60 p-6">
               <p className="font-medium text-[#252723]">Social</p>
               <div className="mt-4 flex flex-wrap items-center gap-4">
-                <a href="https://www.instagram.com/_p1r0tehn1k_?igsh=MTA2NnZjY2Y0M2NpaA==" className="inline-flex h-14 w-14 items-center justify-center border border-[#53684f]/35 bg-[#f5f1e7] text-[#53684f] transition duration-300 hover:border-[#53684f] hover:bg-[#53684f] hover:text-[#f7f3e9]" aria-label="Instagram">
+                <a href="https://www.instagram.com/_p1r0tehn1kk_?igsh=MTA2NnZjY2Y0M2NpaA==" className="inline-flex h-14 w-14 items-center justify-center border border-[#53684f]/35 bg-[#f5f1e7] text-[#53684f] transition duration-300 hover:border-[#53684f] hover:bg-[#53684f] hover:text-[#f7f3e9]" aria-label="Instagram">
                   <FaInstagram className="h-6 w-6" />
                 </a>
                 <a href="https://t.me/Danilich16" className="inline-flex h-14 w-14 items-center justify-center border border-[#53684f]/35 bg-[#f5f1e7] text-[#53684f] transition hover:border-[#53684f] hover:bg-[#53684f] hover:text-[#f7f3e9]" aria-label="Telegram">
